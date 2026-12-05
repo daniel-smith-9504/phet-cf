@@ -47,6 +47,11 @@ phet-offline/
 
 合计 **128 个 HTML5 模拟**，约 **370 MB**（一个模拟一文件，图片、声音、字符串全部内嵌，因此可以单文件拷走）。
 
+## 语言说明
+
+- 106 个模拟自带官方简体中文界面（`*_zh_CN.html`）
+- 22 个模拟 PhET 官方尚未提供中文版，进入后界面为英文，导航页卡片上标有「英文界面」；这些模拟的标题和简介已在导航页统一译为中文
+
 不含旧版 Java 模拟（`*.jar` 与需 CheerpJ 的条目），这些在离线环境下需要额外运行时，不稳定。
 
 ## 导航页功能
@@ -64,6 +69,8 @@ python build_manifest.py   # 拉取最新的 PhET 元数据（需要联网）
 python download.py         # 只下载缺失的文件
 python build_index.py      # 重新生成导航页
 ```
+
+翻译文案存放在 `translations.json`，改完执行 `python apply_translations.py && python build_index.py` 即可生效。
 
 `download.py 某个名称` 可只下载单个模拟，例如 `python download.py pendulum-lab`。
 
