@@ -24,285 +24,6 @@
  ],
  "sims": [
   {
-   "slug": "alpha-decay",
-   "id": 1277,
-   "title": "α 衰变",
-   "title_en": "Alpha Decay",
-   "desc": "原子核在 α 衰变时会发生什么？观察 α 粒子从原子核中逃逸，了解量子隧穿如何使这一过程成为可能。通过观察样品中的原子随时间衰变，理解半衰期的含义：单个衰变事件是随机的，而大量原子却遵循可预测的指数规律。",
-   "desc_en": "What happens to a nucleus during alpha decay? Watch alpha particles escape from a nucleus and explore how quantum tunneling makes this possible. Discover what half-life means by observing how a sample of atoms decays over time. See how individual decay events are random, yet large samples follow a predictable exponential pattern.",
-   "subjects": [
-    "化学",
-    "物理"
-   ],
-   "grade_low": 2,
-   "grade_high": 3,
-   "run_url": "/sims/html/alpha-decay/latest/alpha-decay_en.html",
-   "lang": "en",
-   "version": "1.0.2",
-   "file": "sims/alpha-decay/alpha-decay_en.html",
-   "thumb": "assets/thumbs/alpha-decay.png"
-  },
-  {
-   "slug": "band-structure",
-   "id": 1280,
-   "title": "能带结构",
-   "title_en": "Band Structure",
-   "desc": "探索原子晶体中能带的起源。能带结构决定了材料如何导电。",
-   "desc_en": "Explore the origin of energy bands in crystals of atoms. The structure of these bands determines how materials conduct electricity.",
-   "subjects": [
-    "化学",
-    "物理"
-   ],
-   "grade_low": 2,
-   "grade_high": 3,
-   "run_url": "/sims/html/band-structure/latest/band-structure_en.html",
-   "lang": "en",
-   "version": "1.0.0",
-   "file": "sims/band-structure/band-structure_en.html",
-   "thumb": "assets/thumbs/band-structure.png"
-  },
-  {
-   "slug": "beta-decay",
-   "id": 1278,
-   "title": "β 衰变",
-   "title_en": "Beta Decay",
-   "desc": "观察 β 粒子从原子核中逃逸。通过观察样品中的原子随时间衰变，理解半衰期的含义：单个衰变事件是随机的，而大量原子却遵循可预测的指数规律。",
-   "desc_en": "Watch beta particles escape from a nucleus. Discover what half-life means by observing how a sample of atoms decays over time. See how individual decay events are random, yet large samples follow a predictable exponential pattern.",
-   "subjects": [
-    "化学",
-    "物理"
-   ],
-   "grade_low": 2,
-   "grade_high": 3,
-   "run_url": "/sims/html/beta-decay/latest/beta-decay_en.html",
-   "lang": "en",
-   "version": "1.0.2",
-   "file": "sims/beta-decay/beta-decay_en.html",
-   "thumb": "assets/thumbs/beta-decay.png"
-  },
-  {
-   "slug": "bound-state-superposition",
-   "id": 1281,
-   "title": "束缚态叠加",
-   "title_en": "Bound State Superposition",
-   "desc": "探索束缚在势阱中的量子“粒子”的能量本征态，以及这些态的叠加如何通过概率密度和波函数随时间演化。",
-   "desc_en": "Explore the energy eigenstates of quantum \"particles\" bound in potential wells and how superpositions of those states evolve in time through their probability density and wave functions.",
-   "subjects": [
-    "化学",
-    "物理"
-   ],
-   "grade_low": 3,
-   "grade_high": 3,
-   "run_url": "/sims/html/bound-state-superposition/latest/bound-state-superposition_en.html",
-   "lang": "en",
-   "version": "1.0.0",
-   "file": "sims/bound-state-superposition/bound-state-superposition_en.html",
-   "thumb": "assets/thumbs/bound-state-superposition.png"
-  },
-  {
-   "slug": "build-a-nucleus",
-   "id": 253,
-   "title": "构建原子核",
-   "title_en": "Build a Nucleus",
-   "desc": "改变中子或质子的数量，会如何影响核素种类、原子核的稳定性及其可能的衰变方式？探索不同核素，认识常见的衰变路径，并通过核素图将其可视化，进一步了解原子核内部的能级结构。",
-   "desc_en": "How does changing the number of neutrons or protons affect the nuclear species, the stability of a nucleus, and its possible decay mechanisms?  Explore different species, and learn about the common decay paths! Visualize these through the chart of the nuclides and discover the inner energy levels of the nucleus.",
-   "subjects": [
-    "化学",
-    "物理"
-   ],
-   "grade_low": 2,
-   "grade_high": 3,
-   "run_url": "/sims/html/build-a-nucleus/latest/build-a-nucleus_en.html",
-   "lang": "en",
-   "version": "1.1.12",
-   "file": "sims/build-a-nucleus/build-a-nucleus_en.html",
-   "thumb": "assets/thumbs/build-a-nucleus.png"
-  },
-  {
-   "slug": "buoyancy",
-   "id": 269,
-   "title": "浮力",
-   "title_en": "Buoyancy",
-   "desc": "物体什么时候浮、什么时候沉？在可以更换液体的水池中，用木块、不同形状的材料、装有物质的瓶子以及船上的货物做实验，了解浮力如何起作用、涉及哪些力。",
-   "desc_en": "When will objects float, and when will they sink? Learn how buoyancy works and the forces involved by experimenting with objects, like blocks, materials with different shapes, a bottle with substances inside, and blocks in a boat, in a pool with a fluid that can be modified.",
-   "subjects": [
-    "物理"
-   ],
-   "grade_low": 2,
-   "grade_high": 3,
-   "run_url": "/sims/html/buoyancy/latest/buoyancy_en.html",
-   "lang": "en",
-   "version": "1.2.14",
-   "file": "sims/buoyancy/buoyancy_en.html",
-   "thumb": "assets/thumbs/buoyancy.png"
-  },
-  {
-   "slug": "buoyancy-basics",
-   "id": 270,
-   "title": "浮力：基础",
-   "title_en": "Buoyancy: Basics",
-   "desc": "物体什么时候浮、什么时候沉？改变木块的体积和质量，把它们放入装有不同密度液体的水池中，了解浮力的原理。分析木块浸入液体时受到的力，找出影响浮力大小的变量。",
-   "desc_en": "When will objects float, and when will they sink? Learn how buoyancy works by experimenting with different blocks, modifying their volume and mass, and placing them in the pool with fluids of different densities.  Analyze the forces generated when the block is inside the pool, and identify the variables that affect the buoyant force.",
-   "subjects": [
-    "物理"
-   ],
-   "grade_low": 1,
-   "grade_high": 2,
-   "run_url": "/sims/html/buoyancy-basics/latest/buoyancy-basics_en.html",
-   "lang": "en",
-   "version": "1.2.13",
-   "file": "sims/buoyancy-basics/buoyancy-basics_en.html",
-   "thumb": "assets/thumbs/buoyancy-basics.png"
-  },
-  {
-   "slug": "calculus-grapher",
-   "id": 259,
-   "title": "微积分绘图器",
-   "title_en": "Calculus Grapher",
-   "desc": "拖动任意函数的图像，同时查看它的积分、一阶导数和二阶导数图像。沿曲线拖动切线，并累积曲线下方的面积。",
-   "desc_en": "Manipulate a graph of any function and see graphs of its integral, first derivative, and second derivative. Drag the tangent line along the curve, and accumulate area under the curve.",
-   "subjects": [
-    "数学与统计",
-    "物理"
-   ],
-   "grade_low": 2,
-   "grade_high": 3,
-   "run_url": "/sims/html/calculus-grapher/latest/calculus-grapher_en.html",
-   "lang": "en",
-   "version": "1.1.3",
-   "file": "sims/calculus-grapher/calculus-grapher_en.html",
-   "thumb": "assets/thumbs/calculus-grapher.png"
-  },
-  {
-   "slug": "center-and-variability",
-   "id": 251,
-   "title": "集中趋势与离散程度",
-   "title_en": "Center and Variability",
-   "desc": "让学生探索并比较集中趋势与离散程度的度量，包括平均数、中位数、极差、四分位距和平均绝对偏差。",
-   "desc_en": "Center and Variability allows students to explore and compare measures of center and variability, including mean, median, range, IQR, and MAD.",
-   "subjects": [
-    "数学与统计"
-   ],
-   "grade_low": 1,
-   "grade_high": 1,
-   "run_url": "/sims/html/center-and-variability/latest/center-and-variability_en.html",
-   "lang": "en",
-   "version": "1.2.8",
-   "file": "sims/center-and-variability/center-and-variability_en.html",
-   "thumb": "assets/thumbs/center-and-variability.png"
-  },
-  {
-   "slug": "circuit-construction-kit-ac",
-   "id": 248,
-   "title": "电路组装套件：交流",
-   "title_en": "Circuit Construction Kit: AC",
-   "desc": "补数键控的新版本为你的工具箱增加电容器、感应器和交流电压源！现在你可以画出与时间形成函数关系的电流和电压。",
-   "desc_en": "Experiment with an electronics kit! Build circuits with batteries, resistors, ideal and non-Ohmic light bulbs, fuses, and switches. Build circuits with AC voltage sources, batteries, resistors, capacitors, inductors, fuses, and switches. Take measurements with a lifelike ammeter and voltmeter and graph the current and voltage as a function of time. View the circuit as a schematic diagram or switch to a lifelike view.",
-   "subjects": [
-    "物理"
-   ],
-   "grade_low": 2,
-   "grade_high": 3,
-   "run_url": "/sims/html/circuit-construction-kit-ac/latest/circuit-construction-kit-ac_zh_CN.html",
-   "lang": "zh_CN",
-   "version": "1.0.25",
-   "file": "sims/circuit-construction-kit-ac/circuit-construction-kit-ac_zh_CN.html",
-   "thumb": "assets/thumbs/circuit-construction-kit-ac.png"
-  },
-  {
-   "slug": "double-wells-and-covalent-bonds",
-   "id": 1282,
-   "title": "双势阱与共价键",
-   "title_en": "Double Wells and Covalent Bonds",
-   "desc": "探索双势阱中的隧穿劈裂。这一经典问题描述了许多物理系统，包括共价键、约瑟夫森结，以及自旋 1/2 粒子和氨分子这样的二态系统。",
-   "desc_en": "Explore tunneling splitting in double well potentials. This classic problem describes many physical systems, including covalent bonds, Josephson junctions, and two-state systems such as spin 1/2 particles and ammonia molecules.",
-   "subjects": [
-    "化学",
-    "物理"
-   ],
-   "grade_low": 2,
-   "grade_high": 3,
-   "run_url": "/sims/html/double-wells-and-covalent-bonds/latest/double-wells-and-covalent-bonds_en.html",
-   "lang": "en",
-   "version": "1.0.0",
-   "file": "sims/double-wells-and-covalent-bonds/double-wells-and-covalent-bonds_en.html",
-   "thumb": "assets/thumbs/double-wells-and-covalent-bonds.png"
-  },
-  {
-   "slug": "fourier-making-waves",
-   "id": 245,
-   "title": "傅里叶：制造波",
-   "title_en": "Fourier: Making Waves",
-   "desc": "把正弦或余弦波叠加起来，合成不同形状的波。改变各次谐波的振幅，听听声音会有什么变化。在“波形游戏”中组合谐波去匹配目标波形；还可以构造波包，探索改变傅里叶分量间隔和波包宽度带来的影响。",
-   "desc_en": "Add up sines or cosines to make waves of different shapes. Discover how changing the amplitudes of different harmonics changes the sound you hear. Play the Wave Game and combine harmonics to match a target waveform. Construct wave packets and explore the effects of changing the spacing between Fourier components and wave packet width.",
-   "subjects": [
-    "化学",
-    "数学与统计",
-    "物理"
-   ],
-   "grade_low": 2,
-   "grade_high": 3,
-   "run_url": "/sims/html/fourier-making-waves/latest/fourier-making-waves_en.html",
-   "lang": "en",
-   "version": "1.1.7",
-   "file": "sims/fourier-making-waves/fourier-making-waves_en.html",
-   "thumb": "assets/thumbs/fourier-making-waves.png"
-  },
-  {
-   "slug": "mean-share-and-balance",
-   "id": 254,
-   "title": "平均数：分享与平衡",
-   "title_en": "Mean: Share and Balance",
-   "desc": "通过调平水杯、分配糖果棒、公平分苹果、寻找横梁的平衡点来探索平均数。构造一组具有目标平均值的数据，并挑战自己在揭晓前预测平均数。",
-   "desc_en": "Explore the mean by leveling cups of water, distributing candy bars, fairly sharing apples, and finding the balance point of a beam. Build a data set with a target mean. Challenge yourself to predict the mean before revealing it.",
-   "subjects": [
-    "数学与统计"
-   ],
-   "grade_low": 1,
-   "grade_high": 1,
-   "run_url": "/sims/html/mean-share-and-balance/latest/mean-share-and-balance_en.html",
-   "lang": "en",
-   "version": "1.1.11",
-   "file": "sims/mean-share-and-balance/mean-share-and-balance_en.html",
-   "thumb": "assets/thumbs/mean-share-and-balance.png"
-  },
-  {
-   "slug": "number-compare",
-   "id": 258,
-   "title": "数的比较",
-   "title_en": "Number Compare",
-   "desc": "比较用数字、实物、集合和十格阵表示的数。用句子、数轴或堆叠的单位块判断哪一组更多，并听两种语言朗读的比较结果。",
-   "desc_en": "Compare numbers represented as numerals, objects, groups, and ten frames. Use a sentence, number line, or stacked units to determine the larger group. Hear the comparison spoken aloud in two different languages.",
-   "subjects": [
-    "数学与统计"
-   ],
-   "grade_low": 0,
-   "grade_high": 0,
-   "run_url": "/sims/html/number-compare/latest/number-compare_zh_CN.html",
-   "lang": "zh_CN",
-   "version": "1.0.15",
-   "file": "sims/number-compare/number-compare_zh_CN.html",
-   "thumb": "assets/thumbs/number-compare.png"
-  },
-  {
-   "slug": "number-pairs",
-   "id": 273,
-   "title": "数对",
-   "title_en": "Number Pairs",
-   "desc": "在多种情境中创建数对，对 0–20 的数进行组合、分解和相加。和会变色的魔法珠、小猫一起玩，还能在数轴上做加法！",
-   "desc_en": "Create number pairs to compose, decompose, and add numbers from 0-20 in multiple contexts. Play with magic beads and kittens that can change color! Add numbers on a number line!",
-   "subjects": [
-    "数学与统计"
-   ],
-   "grade_low": 0,
-   "grade_high": 0,
-   "run_url": "/sims/html/number-pairs/latest/number-pairs_en.html",
-   "lang": "en",
-   "version": "2.0.6",
-   "file": "sims/number-pairs/number-pairs_en.html",
-   "thumb": "assets/thumbs/number-pairs.png"
-  },
-  {
    "slug": "ph-scale",
    "id": 173,
    "title": "PH值 ",
@@ -323,175 +44,6 @@
    "thumb": "assets/thumbs/ph-scale.png"
   },
   {
-   "slug": "particle-in-a-box",
-   "id": 1283,
-   "title": "箱中粒子",
-   "title_en": "Particle in a Box",
-   "desc": "探索束缚在无限深方形势阱中的量子“粒子”的性质。研究势阱宽度如何影响束缚态的能级与波函数，以及叠加态如何随时间演化。",
-   "desc_en": "Explore the properties of quantum \"particles\" bound in an infinite square potential well. Explore how the width of the potential well affects the energy levels and wave functions of bound states and how superposition states evolve in time.",
-   "subjects": [
-    "化学",
-    "物理"
-   ],
-   "grade_low": 2,
-   "grade_high": 3,
-   "run_url": "/sims/html/particle-in-a-box/latest/particle-in-a-box_en.html",
-   "lang": "en",
-   "version": "1.0.0",
-   "file": "sims/particle-in-a-box/particle-in-a-box_en.html",
-   "thumb": "assets/thumbs/particle-in-a-box.png"
-  },
-  {
-   "slug": "photoelectric-effect",
-   "id": 1284,
-   "title": "光电效应",
-   "title_en": "Photoelectric Effect",
-   "desc": "看看光如何把电子从金属靶上打出来，重现这个开创量子力学领域的实验。",
-   "desc_en": "See how light knocks electrons off a metal target, and recreate the experiment that spawned the field of quantum mechanics.",
-   "subjects": [
-    "化学",
-    "物理"
-   ],
-   "grade_low": 2,
-   "grade_high": 3,
-   "run_url": "/sims/html/photoelectric-effect/latest/photoelectric-effect_en.html",
-   "lang": "en",
-   "version": "1.0.0",
-   "file": "sims/photoelectric-effect/photoelectric-effect_en.html",
-   "thumb": "assets/thumbs/photoelectric-effect.png"
-  },
-  {
-   "slug": "projectile-data-lab",
-   "id": 263,
-   "title": "抛体数据实验室",
-   "title_en": "Projectile Data Lab",
-   "desc": "“抛体数据实验室”让学生在抛体运动的情境中动手采集数据并进行分析。",
-   "desc_en": "The Projectile Data Lab simulation allows students to engage in hands-on data collection and analysis through the context of projectile motion.",
-   "subjects": [
-    "数学与统计",
-    "物理"
-   ],
-   "grade_low": 2,
-   "grade_high": 3,
-   "run_url": "/sims/html/projectile-data-lab/latest/projectile-data-lab_en.html",
-   "lang": "en",
-   "version": "1.0.14",
-   "file": "sims/projectile-data-lab/projectile-data-lab_en.html",
-   "thumb": "assets/thumbs/projectile-data-lab.png"
-  },
-  {
-   "slug": "projectile-sampling-distributions",
-   "id": 264,
-   "title": "抛体抽样分布",
-   "title_en": "Projectile Sampling Distributions",
-   "desc": "在发射抛体的真实情境中动手采集数据并分析。探索不同发射参数如何产生各种分布，亲眼看到中心极限定理“活”起来！",
-   "desc_en": "Engage in hands-on data collection and analysis through the rich context of launching projectiles. Explore how different launch parameters create a variety of distributions as you watch the Central Limit Theorem come to life!",
-   "subjects": [
-    "数学与统计"
-   ],
-   "grade_low": 2,
-   "grade_high": 3,
-   "run_url": "/sims/html/projectile-sampling-distributions/latest/projectile-sampling-distributions_en.html",
-   "lang": "en",
-   "version": "1.0.15",
-   "file": "sims/projectile-sampling-distributions/projectile-sampling-distributions_en.html",
-   "thumb": "assets/thumbs/projectile-sampling-distributions.png"
-  },
-  {
-   "slug": "quadrilateral",
-   "id": 261,
-   "title": "四边形",
-   "title_en": "Quadrilateral",
-   "desc": "通过移动四边形的边和顶点，探索各种四边形的性质以及它们之间的关系。",
-   "desc_en": "Explore the properties of and relationships between named four-sided shapes by moving sides and corners of a quadrilateral.",
-   "subjects": [
-    "数学与统计"
-   ],
-   "grade_low": 0,
-   "grade_high": 1,
-   "run_url": "/sims/html/quadrilateral/latest/quadrilateral_en.html",
-   "lang": "en",
-   "version": "1.1.16",
-   "file": "sims/quadrilateral/quadrilateral_en.html",
-   "thumb": "assets/thumbs/quadrilateral.png"
-  },
-  {
-   "slug": "quantum-bound-states",
-   "id": 1279,
-   "title": "量子束缚态",
-   "title_en": "Quantum Bound States",
-   "desc": "探索束缚在势阱中的量子“粒子”的性质。研究一个、两个或多个势阱的形状如何影响束缚态的能级和波函数，以及叠加态如何随时间演化。",
-   "desc_en": "Explore the properties of quantum \"particles\" bound in potential wells. Explore how the shape of a potential well affects the energy levels and wave functions of bound states in one, two, or many wells, and how superposition states evolve in time.",
-   "subjects": [
-    "化学",
-    "物理"
-   ],
-   "grade_low": 2,
-   "grade_high": 3,
-   "run_url": "/sims/html/quantum-bound-states/latest/quantum-bound-states_en.html",
-   "lang": "en",
-   "version": "1.0.0",
-   "file": "sims/quantum-bound-states/quantum-bound-states_en.html",
-   "thumb": "assets/thumbs/quantum-bound-states.png"
-  },
-  {
-   "slug": "quantum-coin-toss",
-   "id": 274,
-   "title": "量子抛硬币",
-   "title_en": "Quantum Coin Toss",
-   "desc": "比较经典的偏置硬币与可以制备在叠加态上的量子“硬币”之间的异同！",
-   "desc_en": "Compare the similarities and differences between classical biased coins and quantum \"coins\" that can be prepared in a superposition of states!",
-   "subjects": [
-    "化学",
-    "物理"
-   ],
-   "grade_low": 2,
-   "grade_high": 3,
-   "run_url": "/sims/html/quantum-coin-toss/latest/quantum-coin-toss_en.html",
-   "lang": "en",
-   "version": "1.0.6",
-   "file": "sims/quantum-coin-toss/quantum-coin-toss_en.html",
-   "thumb": "assets/thumbs/quantum-coin-toss.png"
-  },
-  {
-   "slug": "quantum-measurement",
-   "id": 272,
-   "title": "量子测量",
-   "title_en": "Quantum Measurement",
-   "desc": "探索二能级量子系统以及测量量子态的结果。比较经典偏置硬币的一次抛掷与量子“硬币”的观测结果有何异同，并学习如何用布洛赫球表示量子态。",
-   "desc_en": "Explore 2-level quantum systems and the results of measuring quantum states. Discover the similarities and differences between how a flip of a classical biased coin compares to observations of a quantum \"coin\". Discover how a quantum state can be visualized with the Bloch sphere representation.",
-   "subjects": [
-    "化学",
-    "物理"
-   ],
-   "grade_low": 2,
-   "grade_high": 3,
-   "run_url": "/sims/html/quantum-measurement/latest/quantum-measurement_en.html",
-   "lang": "en",
-   "version": "1.0.7",
-   "file": "sims/quantum-measurement/quantum-measurement_en.html",
-   "thumb": "assets/thumbs/quantum-measurement.png"
-  },
-  {
-   "slug": "quantum-wave-interference",
-   "id": 1276,
-   "title": "量子波干涉",
-   "title_en": "Quantum Wave Interference",
-   "desc": "光子、电子和原子什么时候像粒子、什么时候像波？观察波穿过双缝后扩散并发生干涉，最终在屏幕上被探测为一个个小点。用量子探测器探索测量如何改变波以及屏幕上形成的图案。",
-   "desc_en": "When do photons, electrons, and atoms behave like particles and when do they behave like waves? Watch waves spread out and interfere as they pass through a double slit, then get detected on a screen as tiny dots. Use quantum detectors to explore how measurements change the waves and the patterns they produce on the screen.",
-   "subjects": [
-    "化学",
-    "物理"
-   ],
-   "grade_low": 2,
-   "grade_high": 3,
-   "run_url": "/sims/html/quantum-wave-interference/latest/quantum-wave-interference_en.html",
-   "lang": "en",
-   "version": "1.0.2",
-   "file": "sims/quantum-wave-interference/quantum-wave-interference_en.html",
-   "thumb": "assets/thumbs/quantum-wave-interference.png"
-  },
-  {
    "slug": "ph-scale-basics",
    "id": 150,
    "title": "pH值:基础",
@@ -508,6 +60,44 @@
    "version": "1.7.7",
    "file": "sims/ph-scale-basics/ph-scale-basics_zh_CN.html",
    "thumb": "assets/thumbs/ph-scale-basics.png"
+  },
+  {
+   "slug": "alpha-decay",
+   "id": 1277,
+   "title": "α 衰变",
+   "title_en": "Alpha Decay",
+   "desc": "原子核在 α 衰变时会发生什么？观察 α 粒子从原子核中逃逸，了解量子隧穿如何使这一过程成为可能。通过观察样品中的原子随时间衰变，理解半衰期的含义：单个衰变事件是随机的，而大量原子却遵循可预测的指数规律。",
+   "desc_en": "What happens to a nucleus during alpha decay? Watch alpha particles escape from a nucleus and explore how quantum tunneling makes this possible. Discover what half-life means by observing how a sample of atoms decays over time. See how individual decay events are random, yet large samples follow a predictable exponential pattern.",
+   "subjects": [
+    "化学",
+    "物理"
+   ],
+   "grade_low": 2,
+   "grade_high": 3,
+   "run_url": "/sims/html/alpha-decay/latest/alpha-decay_en.html",
+   "lang": "en",
+   "version": "1.0.2",
+   "file": "sims/alpha-decay/alpha-decay_en.html",
+   "thumb": "assets/thumbs/alpha-decay.png"
+  },
+  {
+   "slug": "beta-decay",
+   "id": 1278,
+   "title": "β 衰变",
+   "title_en": "Beta Decay",
+   "desc": "观察 β 粒子从原子核中逃逸。通过观察样品中的原子随时间衰变，理解半衰期的含义：单个衰变事件是随机的，而大量原子却遵循可预测的指数规律。",
+   "desc_en": "Watch beta particles escape from a nucleus. Discover what half-life means by observing how a sample of atoms decays over time. See how individual decay events are random, yet large samples follow a predictable exponential pattern.",
+   "subjects": [
+    "化学",
+    "物理"
+   ],
+   "grade_low": 2,
+   "grade_high": 3,
+   "run_url": "/sims/html/beta-decay/latest/beta-decay_en.html",
+   "lang": "en",
+   "version": "1.0.2",
+   "file": "sims/beta-decay/beta-decay_en.html",
+   "thumb": "assets/thumbs/beta-decay.png"
   },
   {
    "slug": "least-squares-regression",
@@ -618,6 +208,45 @@
    "version": "1.0.24",
    "file": "sims/circuit-construction-kit-ac-virtual-lab/circuit-construction-kit-ac-virtual-lab_zh_CN.html",
    "thumb": "assets/thumbs/circuit-construction-kit-ac-virtual-lab.png"
+  },
+  {
+   "slug": "fourier-making-waves",
+   "id": 245,
+   "title": "傅里叶：制造波",
+   "title_en": "Fourier: Making Waves",
+   "desc": "把正弦或余弦波叠加起来，合成不同形状的波。改变各次谐波的振幅，听听声音会有什么变化。在“波形游戏”中组合谐波去匹配目标波形；还可以构造波包，探索改变傅里叶分量间隔和波包宽度带来的影响。",
+   "desc_en": "Add up sines or cosines to make waves of different shapes. Discover how changing the amplitudes of different harmonics changes the sound you hear. Play the Wave Game and combine harmonics to match a target waveform. Construct wave packets and explore the effects of changing the spacing between Fourier components and wave packet width.",
+   "subjects": [
+    "化学",
+    "数学与统计",
+    "物理"
+   ],
+   "grade_low": 2,
+   "grade_high": 3,
+   "run_url": "/sims/html/fourier-making-waves/latest/fourier-making-waves_en.html",
+   "lang": "en",
+   "version": "1.1.7",
+   "file": "sims/fourier-making-waves/fourier-making-waves_en.html",
+   "thumb": "assets/thumbs/fourier-making-waves.png"
+  },
+  {
+   "slug": "photoelectric-effect",
+   "id": 1284,
+   "title": "光电效应",
+   "title_en": "Photoelectric Effect",
+   "desc": "看看光如何把电子从金属靶上打出来，重现这个开创量子力学领域的实验。",
+   "desc_en": "See how light knocks electrons off a metal target, and recreate the experiment that spawned the field of quantum mechanics.",
+   "subjects": [
+    "化学",
+    "物理"
+   ],
+   "grade_low": 2,
+   "grade_high": 3,
+   "run_url": "/sims/html/photoelectric-effect/latest/photoelectric-effect_en.html",
+   "lang": "en",
+   "version": "1.0.0",
+   "file": "sims/photoelectric-effect/photoelectric-effect_en.html",
+   "thumb": "assets/thumbs/photoelectric-effect.png"
   },
   {
    "slug": "bending-light",
@@ -987,6 +616,25 @@
    "thumb": "assets/thumbs/atomic-interactions.png"
   },
   {
+   "slug": "double-wells-and-covalent-bonds",
+   "id": 1282,
+   "title": "双势阱与共价键",
+   "title_en": "Double Wells and Covalent Bonds",
+   "desc": "探索双势阱中的隧穿劈裂。这一经典问题描述了许多物理系统，包括共价键、约瑟夫森结，以及自旋 1/2 粒子和氨分子这样的二态系统。",
+   "desc_en": "Explore tunneling splitting in double well potentials. This classic problem describes many physical systems, including covalent bonds, Josephson junctions, and two-state systems such as spin 1/2 particles and ammonia molecules.",
+   "subjects": [
+    "化学",
+    "物理"
+   ],
+   "grade_low": 2,
+   "grade_high": 3,
+   "run_url": "/sims/html/double-wells-and-covalent-bonds/latest/double-wells-and-covalent-bonds_en.html",
+   "lang": "en",
+   "version": "1.0.0",
+   "file": "sims/double-wells-and-covalent-bonds/double-wells-and-covalent-bonds_en.html",
+   "thumb": "assets/thumbs/double-wells-and-covalent-bonds.png"
+  },
+  {
    "slug": "reactants-products-and-leftovers",
    "id": 174,
    "title": "反应物，生成物及未反应物",
@@ -1115,6 +763,24 @@
    "thumb": "assets/thumbs/arithmetic.png"
   },
   {
+   "slug": "quadrilateral",
+   "id": 261,
+   "title": "四边形",
+   "title_en": "Quadrilateral",
+   "desc": "通过移动四边形的边和顶点，探索各种四边形的性质以及它们之间的关系。",
+   "desc_en": "Explore the properties of and relationships between named four-sided shapes by moving sides and corners of a quadrilateral.",
+   "subjects": [
+    "数学与统计"
+   ],
+   "grade_low": 0,
+   "grade_high": 1,
+   "run_url": "/sims/html/quadrilateral/latest/quadrilateral_en.html",
+   "lang": "en",
+   "version": "1.1.16",
+   "file": "sims/quadrilateral/quadrilateral_en.html",
+   "thumb": "assets/thumbs/quadrilateral.png"
+  },
+  {
    "slug": "gene-expression-essentials",
    "id": 208,
    "title": "基因表达基础",
@@ -1152,6 +818,24 @@
    "version": "1.2.12",
    "file": "sims/density/density_zh_CN.html",
    "thumb": "assets/thumbs/density.png"
+  },
+  {
+   "slug": "mean-share-and-balance",
+   "id": 254,
+   "title": "平均数：分享与平衡",
+   "title_en": "Mean: Share and Balance",
+   "desc": "通过调平水杯、分配糖果棒、公平分苹果、寻找横梁的平衡点来探索平均数。构造一组具有目标平均值的数据，并挑战自己在揭晓前预测平均数。",
+   "desc_en": "Explore the mean by leveling cups of water, distributing candy bars, fairly sharing apples, and finding the balance point of a beam. Build a data set with a target mean. Challenge yourself to predict the mean before revealing it.",
+   "subjects": [
+    "数学与统计"
+   ],
+   "grade_low": 1,
+   "grade_high": 1,
+   "run_url": "/sims/html/mean-share-and-balance/latest/mean-share-and-balance_en.html",
+   "lang": "en",
+   "version": "1.1.11",
+   "file": "sims/mean-share-and-balance/mean-share-and-balance_en.html",
+   "thumb": "assets/thumbs/mean-share-and-balance.png"
   },
   {
    "slug": "balancing-act",
@@ -1249,6 +933,25 @@
    "thumb": "assets/thumbs/gravity-force-lab-basics.png"
   },
   {
+   "slug": "calculus-grapher",
+   "id": 259,
+   "title": "微积分绘图器",
+   "title_en": "Calculus Grapher",
+   "desc": "拖动任意函数的图像，同时查看它的积分、一阶导数和二阶导数图像。沿曲线拖动切线，并累积曲线下方的面积。",
+   "desc_en": "Manipulate a graph of any function and see graphs of its integral, first derivative, and second derivative. Drag the tangent line along the curve, and accumulate area under the curve.",
+   "subjects": [
+    "数学与统计",
+    "物理"
+   ],
+   "grade_low": 2,
+   "grade_high": 3,
+   "run_url": "/sims/html/calculus-grapher/latest/calculus-grapher_en.html",
+   "lang": "en",
+   "version": "1.1.3",
+   "file": "sims/calculus-grapher/calculus-grapher_en.html",
+   "thumb": "assets/thumbs/calculus-grapher.png"
+  },
+  {
    "slug": "my-solar-system",
    "id": 256,
    "title": "我的太阳系",
@@ -1286,6 +989,43 @@
    "version": "1.1.9",
    "file": "sims/diffusion/diffusion_zh_CN.html",
    "thumb": "assets/thumbs/diffusion.png"
+  },
+  {
+   "slug": "projectile-sampling-distributions",
+   "id": 264,
+   "title": "抛体抽样分布",
+   "title_en": "Projectile Sampling Distributions",
+   "desc": "在发射抛体的真实情境中动手采集数据并分析。探索不同发射参数如何产生各种分布，亲眼看到中心极限定理“活”起来！",
+   "desc_en": "Engage in hands-on data collection and analysis through the rich context of launching projectiles. Explore how different launch parameters create a variety of distributions as you watch the Central Limit Theorem come to life!",
+   "subjects": [
+    "数学与统计"
+   ],
+   "grade_low": 2,
+   "grade_high": 3,
+   "run_url": "/sims/html/projectile-sampling-distributions/latest/projectile-sampling-distributions_en.html",
+   "lang": "en",
+   "version": "1.0.15",
+   "file": "sims/projectile-sampling-distributions/projectile-sampling-distributions_en.html",
+   "thumb": "assets/thumbs/projectile-sampling-distributions.png"
+  },
+  {
+   "slug": "projectile-data-lab",
+   "id": 263,
+   "title": "抛体数据实验室",
+   "title_en": "Projectile Data Lab",
+   "desc": "“抛体数据实验室”让学生在抛体运动的情境中动手采集数据并进行分析。",
+   "desc_en": "The Projectile Data Lab simulation allows students to engage in hands-on data collection and analysis through the context of projectile motion.",
+   "subjects": [
+    "数学与统计",
+    "物理"
+   ],
+   "grade_low": 2,
+   "grade_high": 3,
+   "run_url": "/sims/html/projectile-data-lab/latest/projectile-data-lab_en.html",
+   "lang": "en",
+   "version": "1.0.14",
+   "file": "sims/projectile-data-lab/projectile-data-lab_en.html",
+   "thumb": "assets/thumbs/projectile-data-lab.png"
   },
   {
    "slug": "molarity",
@@ -1340,6 +1080,42 @@
    "version": "1.1.15",
    "file": "sims/number-play/number-play_zh_CN.html",
    "thumb": "assets/thumbs/number-play.png"
+  },
+  {
+   "slug": "number-pairs",
+   "id": 273,
+   "title": "数对",
+   "title_en": "Number Pairs",
+   "desc": "在多种情境中创建数对，对 0–20 的数进行组合、分解和相加。和会变色的魔法珠、小猫一起玩，还能在数轴上做加法！",
+   "desc_en": "Create number pairs to compose, decompose, and add numbers from 0-20 in multiple contexts. Play with magic beads and kittens that can change color! Add numbers on a number line!",
+   "subjects": [
+    "数学与统计"
+   ],
+   "grade_low": 0,
+   "grade_high": 0,
+   "run_url": "/sims/html/number-pairs/latest/number-pairs_en.html",
+   "lang": "en",
+   "version": "2.0.6",
+   "file": "sims/number-pairs/number-pairs_en.html",
+   "thumb": "assets/thumbs/number-pairs.png"
+  },
+  {
+   "slug": "number-compare",
+   "id": 258,
+   "title": "数的比较",
+   "title_en": "Number Compare",
+   "desc": "比较用数字、实物、集合和十格阵表示的数。用句子、数轴或堆叠的单位块判断哪一组更多，并听两种语言朗读的比较结果。",
+   "desc_en": "Compare numbers represented as numerals, objects, groups, and ten frames. Use a sentence, number line, or stacked units to determine the larger group. Hear the comparison spoken aloud in two different languages.",
+   "subjects": [
+    "数学与统计"
+   ],
+   "grade_low": 0,
+   "grade_high": 0,
+   "run_url": "/sims/html/number-compare/latest/number-compare_zh_CN.html",
+   "lang": "zh_CN",
+   "version": "1.0.15",
+   "file": "sims/number-compare/number-compare_zh_CN.html",
+   "thumb": "assets/thumbs/number-compare.png"
   },
   {
    "slug": "number-line-integers",
@@ -1434,6 +1210,25 @@
    "thumb": "assets/thumbs/curve-fitting.png"
   },
   {
+   "slug": "bound-state-superposition",
+   "id": 1281,
+   "title": "束缚态叠加",
+   "title_en": "Bound State Superposition",
+   "desc": "探索束缚在势阱中的量子“粒子”的能量本征态，以及这些态的叠加如何通过概率密度和波函数随时间演化。",
+   "desc_en": "Explore the energy eigenstates of quantum \"particles\" bound in potential wells and how superpositions of those states evolve in time through their probability density and wave functions.",
+   "subjects": [
+    "化学",
+    "物理"
+   ],
+   "grade_low": 3,
+   "grade_high": 3,
+   "run_url": "/sims/html/bound-state-superposition/latest/bound-state-superposition_en.html",
+   "lang": "en",
+   "version": "1.0.0",
+   "file": "sims/bound-state-superposition/bound-state-superposition_en.html",
+   "thumb": "assets/thumbs/bound-state-superposition.png"
+  },
+  {
    "slug": "build-a-fraction",
    "id": 220,
    "title": "构建一个分数",
@@ -1450,6 +1245,25 @@
    "version": "1.0.33",
    "file": "sims/build-a-fraction/build-a-fraction_zh_CN.html",
    "thumb": "assets/thumbs/build-a-fraction.png"
+  },
+  {
+   "slug": "build-a-nucleus",
+   "id": 253,
+   "title": "构建原子核",
+   "title_en": "Build a Nucleus",
+   "desc": "改变中子或质子的数量，会如何影响核素种类、原子核的稳定性及其可能的衰变方式？探索不同核素，认识常见的衰变路径，并通过核素图将其可视化，进一步了解原子核内部的能级结构。",
+   "desc_en": "How does changing the number of neutrons or protons affect the nuclear species, the stability of a nucleus, and its possible decay mechanisms?  Explore different species, and learn about the common decay paths! Visualize these through the chart of the nuclides and discover the inner energy levels of the nucleus.",
+   "subjects": [
+    "化学",
+    "物理"
+   ],
+   "grade_low": 2,
+   "grade_high": 3,
+   "run_url": "/sims/html/build-a-nucleus/latest/build-a-nucleus_en.html",
+   "lang": "en",
+   "version": "1.1.12",
+   "file": "sims/build-a-nucleus/build-a-nucleus_en.html",
+   "thumb": "assets/thumbs/build-a-nucleus.png"
   },
   {
    "slug": "proportion-playground",
@@ -1677,6 +1491,42 @@
    "thumb": "assets/thumbs/concentration.png"
   },
   {
+   "slug": "buoyancy",
+   "id": 269,
+   "title": "浮力",
+   "title_en": "Buoyancy",
+   "desc": "物体什么时候浮、什么时候沉？在可以更换液体的水池中，用木块、不同形状的材料、装有物质的瓶子以及船上的货物做实验，了解浮力如何起作用、涉及哪些力。",
+   "desc_en": "When will objects float, and when will they sink? Learn how buoyancy works and the forces involved by experimenting with objects, like blocks, materials with different shapes, a bottle with substances inside, and blocks in a boat, in a pool with a fluid that can be modified.",
+   "subjects": [
+    "物理"
+   ],
+   "grade_low": 2,
+   "grade_high": 3,
+   "run_url": "/sims/html/buoyancy/latest/buoyancy_en.html",
+   "lang": "en",
+   "version": "1.2.14",
+   "file": "sims/buoyancy/buoyancy_en.html",
+   "thumb": "assets/thumbs/buoyancy.png"
+  },
+  {
+   "slug": "buoyancy-basics",
+   "id": 270,
+   "title": "浮力：基础",
+   "title_en": "Buoyancy: Basics",
+   "desc": "物体什么时候浮、什么时候沉？改变木块的体积和质量，把它们放入装有不同密度液体的水池中，了解浮力的原理。分析木块浸入液体时受到的力，找出影响浮力大小的变量。",
+   "desc_en": "When will objects float, and when will they sink? Learn how buoyancy works by experimenting with different blocks, modifying their volume and mass, and placing them in the pool with fluids of different densities.  Analyze the forces generated when the block is inside the pool, and identify the variables that affect the buoyant force.",
+   "subjects": [
+    "物理"
+   ],
+   "grade_low": 1,
+   "grade_high": 2,
+   "run_url": "/sims/html/buoyancy-basics/latest/buoyancy-basics_en.html",
+   "lang": "en",
+   "version": "1.2.13",
+   "file": "sims/buoyancy-basics/buoyancy-basics_en.html",
+   "thumb": "assets/thumbs/buoyancy-basics.png"
+  },
+  {
    "slug": "greenhouse-effect",
    "id": 244,
    "title": "温室效应",
@@ -1824,6 +1674,24 @@
    "thumb": "assets/thumbs/circuit-construction-kit-dc-virtual-lab.png"
   },
   {
+   "slug": "circuit-construction-kit-ac",
+   "id": 248,
+   "title": "电路组装套件：交流",
+   "title_en": "Circuit Construction Kit: AC",
+   "desc": "补数键控的新版本为你的工具箱增加电容器、感应器和交流电压源！现在你可以画出与时间形成函数关系的电流和电压。",
+   "desc_en": "Experiment with an electronics kit! Build circuits with batteries, resistors, ideal and non-Ohmic light bulbs, fuses, and switches. Build circuits with AC voltage sources, batteries, resistors, capacitors, inductors, fuses, and switches. Take measurements with a lifelike ammeter and voltmeter and graph the current and voltage as a function of time. View the circuit as a schematic diagram or switch to a lifelike view.",
+   "subjects": [
+    "物理"
+   ],
+   "grade_low": 2,
+   "grade_high": 3,
+   "run_url": "/sims/html/circuit-construction-kit-ac/latest/circuit-construction-kit-ac_zh_CN.html",
+   "lang": "zh_CN",
+   "version": "1.0.25",
+   "file": "sims/circuit-construction-kit-ac/circuit-construction-kit-ac_zh_CN.html",
+   "thumb": "assets/thumbs/circuit-construction-kit-ac.png"
+  },
+  {
    "slug": "graphing-lines",
    "id": 165,
    "title": "直线图形",
@@ -1969,6 +1837,25 @@
    "thumb": "assets/thumbs/equality-explorer-basics.png"
   },
   {
+   "slug": "particle-in-a-box",
+   "id": 1283,
+   "title": "箱中粒子",
+   "title_en": "Particle in a Box",
+   "desc": "探索束缚在无限深方形势阱中的量子“粒子”的性质。研究势阱宽度如何影响束缚态的能级与波函数，以及叠加态如何随时间演化。",
+   "desc_en": "Explore the properties of quantum \"particles\" bound in an infinite square potential well. Explore how the width of the potential well affects the energy levels and wave functions of bound states and how superposition states evolve in time.",
+   "subjects": [
+    "化学",
+    "物理"
+   ],
+   "grade_low": 2,
+   "grade_high": 3,
+   "run_url": "/sims/html/particle-in-a-box/latest/particle-in-a-box_en.html",
+   "lang": "en",
+   "version": "1.0.0",
+   "file": "sims/particle-in-a-box/particle-in-a-box_en.html",
+   "thumb": "assets/thumbs/particle-in-a-box.png"
+  },
+  {
    "slug": "graphing-slope-intercept",
    "id": 200,
    "title": "绘图:斜率与截距",
@@ -2024,6 +1911,25 @@
    "version": "1.2.6",
    "file": "sims/hookes-law/hookes-law_zh_CN.html",
    "thumb": "assets/thumbs/hookes-law.png"
+  },
+  {
+   "slug": "band-structure",
+   "id": 1280,
+   "title": "能带结构",
+   "title_en": "Band Structure",
+   "desc": "探索原子晶体中能带的起源。能带结构决定了材料如何导电。",
+   "desc_en": "Explore the origin of energy bands in crystals of atoms. The structure of these bands determines how materials conduct electricity.",
+   "subjects": [
+    "化学",
+    "物理"
+   ],
+   "grade_low": 2,
+   "grade_high": 3,
+   "run_url": "/sims/html/band-structure/latest/band-structure_en.html",
+   "lang": "en",
+   "version": "1.0.0",
+   "file": "sims/band-structure/band-structure_en.html",
+   "thumb": "assets/thumbs/band-structure.png"
   },
   {
    "slug": "energy-skate-park",
@@ -2265,6 +2171,82 @@
    "thumb": "assets/thumbs/gravity-and-orbits.png"
   },
   {
+   "slug": "quantum-coin-toss",
+   "id": 274,
+   "title": "量子抛硬币",
+   "title_en": "Quantum Coin Toss",
+   "desc": "比较经典的偏置硬币与可以制备在叠加态上的量子“硬币”之间的异同！",
+   "desc_en": "Compare the similarities and differences between classical biased coins and quantum \"coins\" that can be prepared in a superposition of states!",
+   "subjects": [
+    "化学",
+    "物理"
+   ],
+   "grade_low": 2,
+   "grade_high": 3,
+   "run_url": "/sims/html/quantum-coin-toss/latest/quantum-coin-toss_en.html",
+   "lang": "en",
+   "version": "1.0.6",
+   "file": "sims/quantum-coin-toss/quantum-coin-toss_en.html",
+   "thumb": "assets/thumbs/quantum-coin-toss.png"
+  },
+  {
+   "slug": "quantum-bound-states",
+   "id": 1279,
+   "title": "量子束缚态",
+   "title_en": "Quantum Bound States",
+   "desc": "探索束缚在势阱中的量子“粒子”的性质。研究一个、两个或多个势阱的形状如何影响束缚态的能级和波函数，以及叠加态如何随时间演化。",
+   "desc_en": "Explore the properties of quantum \"particles\" bound in potential wells. Explore how the shape of a potential well affects the energy levels and wave functions of bound states in one, two, or many wells, and how superposition states evolve in time.",
+   "subjects": [
+    "化学",
+    "物理"
+   ],
+   "grade_low": 2,
+   "grade_high": 3,
+   "run_url": "/sims/html/quantum-bound-states/latest/quantum-bound-states_en.html",
+   "lang": "en",
+   "version": "1.0.0",
+   "file": "sims/quantum-bound-states/quantum-bound-states_en.html",
+   "thumb": "assets/thumbs/quantum-bound-states.png"
+  },
+  {
+   "slug": "quantum-wave-interference",
+   "id": 1276,
+   "title": "量子波干涉",
+   "title_en": "Quantum Wave Interference",
+   "desc": "光子、电子和原子什么时候像粒子、什么时候像波？观察波穿过双缝后扩散并发生干涉，最终在屏幕上被探测为一个个小点。用量子探测器探索测量如何改变波以及屏幕上形成的图案。",
+   "desc_en": "When do photons, electrons, and atoms behave like particles and when do they behave like waves? Watch waves spread out and interfere as they pass through a double slit, then get detected on a screen as tiny dots. Use quantum detectors to explore how measurements change the waves and the patterns they produce on the screen.",
+   "subjects": [
+    "化学",
+    "物理"
+   ],
+   "grade_low": 2,
+   "grade_high": 3,
+   "run_url": "/sims/html/quantum-wave-interference/latest/quantum-wave-interference_en.html",
+   "lang": "en",
+   "version": "1.0.2",
+   "file": "sims/quantum-wave-interference/quantum-wave-interference_en.html",
+   "thumb": "assets/thumbs/quantum-wave-interference.png"
+  },
+  {
+   "slug": "quantum-measurement",
+   "id": 272,
+   "title": "量子测量",
+   "title_en": "Quantum Measurement",
+   "desc": "探索二能级量子系统以及测量量子态的结果。比较经典偏置硬币的一次抛掷与量子“硬币”的观测结果有何异同，并学习如何用布洛赫球表示量子态。",
+   "desc_en": "Explore 2-level quantum systems and the results of measuring quantum states. Discover the similarities and differences between how a flip of a classical biased coin compares to observations of a quantum \"coin\". Discover how a quantum state can be visualized with the Bloch sphere representation.",
+   "subjects": [
+    "化学",
+    "物理"
+   ],
+   "grade_low": 2,
+   "grade_high": 3,
+   "run_url": "/sims/html/quantum-measurement/latest/quantum-measurement_en.html",
+   "lang": "en",
+   "version": "1.0.7",
+   "file": "sims/quantum-measurement/quantum-measurement_en.html",
+   "thumb": "assets/thumbs/quantum-measurement.png"
+  },
+  {
    "slug": "pendulum-lab",
    "id": 204,
    "title": "钟摆实验",
@@ -2282,6 +2264,24 @@
    "version": "1.0.37",
    "file": "sims/pendulum-lab/pendulum-lab_zh_CN.html",
    "thumb": "assets/thumbs/pendulum-lab.png"
+  },
+  {
+   "slug": "center-and-variability",
+   "id": 251,
+   "title": "集中趋势与离散程度",
+   "title_en": "Center and Variability",
+   "desc": "让学生探索并比较集中趋势与离散程度的度量，包括平均数、中位数、极差、四分位距和平均绝对偏差。",
+   "desc_en": "Center and Variability allows students to explore and compare measures of center and variability, including mean, median, range, IQR, and MAD.",
+   "subjects": [
+    "数学与统计"
+   ],
+   "grade_low": 1,
+   "grade_high": 1,
+   "run_url": "/sims/html/center-and-variability/latest/center-and-variability_en.html",
+   "lang": "en",
+   "version": "1.2.8",
+   "file": "sims/center-and-variability/center-and-variability_en.html",
+   "thumb": "assets/thumbs/center-and-variability.png"
   },
   {
    "slug": "john-travoltage",

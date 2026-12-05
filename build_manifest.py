@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
-"""从 PhET 元数据生成离线包清单 manifest.json"""
+"""从 PhET 元数据生成离线包清单 manifest.json（需联网拉取元数据）"""
 import json, os, re
 
-META = "/tmp/ph.json"
-OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "manifest.json")
+ROOT = os.path.dirname(os.path.abspath(__file__))
+META = os.path.join(ROOT, ".metadata.json")
+OUT = os.path.join(ROOT, "manifest.json")
+META_URL = "https://phet.colorado.edu/services/metadata/1.3/simulations?format=json"
 
 SUBJECT_ROOTS = {"4": "物理", "13": "化学", "12": "生物", "14": "地球与空间", "15": "数学与统计"}
 SUBJECT_EN = {"物理": "Physics", "化学": "Chemistry", "生物": "Biology",
@@ -11,6 +13,13 @@ SUBJECT_EN = {"物理": "Physics", "化学": "Chemistry", "生物": "Biology",
 
 
 def main():
+    if not os.path.exists(META):
+        import requests
+        print("下载 PhET 元数据…")
+        r = requests.get(META_URL, timeout=(15, 120))
+        r.raise_for_status()
+        with open(META, "w", encoding="utf-8") as f:
+            f.write(r.text)
     d = json.load(open(META, encoding="utf-8"))
     cats = d["categories"]
 
@@ -70,6 +79,22 @@ def main():
             "file": f"sims/{slug}/{slug}_{lang}.html",
             "thumb": f"assets/thumbs/{slug}.png",
         })
+    # 应用人工中文翻译，覆盖官方缺失的中文标题/简介
+    tr_path = os.path.join(ROOT, "translations.json")
+    applied = 0
+    if os.path.exists(tr_path):
+        tr = json.load(open(tr_path, encoding="utf-8"))
+        for it in items:
+            t = tr.get(it["slug"])
+            if not t:
+                continue
+            if t.get("title"):
+                it["title"] = t["title"]
+            if t.get("desc"):
+                it["desc"] = t["desc"]
+            applied += 1
+    print("应用翻译条目:", applied)
+
     items.sort(key=lambda x: x["title"])
     data = {"count": len(items), "subjects": list(SUBJECT_EN.items()), "sims": items}
     with open(OUT, "w", encoding="utf-8") as f:
