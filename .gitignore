@@ -2,3 +2,4 @@
 *.part
 .DS_Store
 .metadata.json
+.work/

@@ -150,6 +150,7 @@
     border-radius:6px;padding:3px 7px;line-height:1
   }
   .tag.en{color:#9a6a1d;background:#fdf5e6;border-color:#f6e6c8}
+  .tag.zh{color:#166534;background:#f0fdf4;border-color:#bbf7d0}
 
   .empty{
     grid-column:1/-1;text-align:center;padding:70px 20px;color:var(--ink-3);
@@ -375,7 +376,7 @@ function render(){
         <div class="desc">${s.desc||''}</div>
         <div class="meta">
           <span class="tag">${gradeLabel(s)}</span>
-          ${s.lang==='en' ? '<span class="tag en">英文界面</span>' : ''}
+          ${s.localized ? '<span class="tag zh">界面汉化</span>' : (s.lang==='en' ? '<span class="tag en">英文界面</span>' : '')}
           <span class="tag" style="margin-left:auto">v${s.version}</span>
         </div>
       </div>`;
