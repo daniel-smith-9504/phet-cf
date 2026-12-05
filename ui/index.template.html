@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PhET 互动模拟 · 离线版</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b6bd8'/%3E%3Ctext x='32' y='42' font-family='Arial' font-size='22' font-weight='bold' fill='white' text-anchor='middle'%3EP%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#f4f6fa; --panel:#ffffff; --ink:#12233b; --ink-2:#4a5c73; --ink-3:#8493a8;
+    --line:#e3e9f2; --brand:#0b6bd8; --brand-2:#0ea5a4;
+    --shadow:0 1px 2px rgba(16,32,56,.06),0 8px 24px rgba(16,32,56,.07);
+    --shadow-h:0 2px 6px rgba(16,32,56,.08),0 18px 40px rgba(16,32,56,.14);
+    --radius:16px;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;background:var(--bg);color:var(--ink);}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;text-decoration:none}
+
+  /* ---------- header ---------- */
+  .topbar{
+    position:sticky;top:0;z-index:20;
+    backdrop-filter:saturate(160%) blur(12px);
+    background:rgba(244,246,250,.82);
+    border-bottom:1px solid var(--line);
+  }
+  .topbar-in{
+    max-width:1280px;margin:0 auto;padding:14px 24px;
+    display:flex;align-items:center;gap:14px;flex-wrap:wrap;
+  }
+  .logo{display:flex;align-items:center;gap:10px;flex:none}
+  .logo-mark{
+    width:38px;height:38px;border-radius:11px;display:grid;place-items:center;
+    background:linear-gradient(135deg,#0b6bd8,#0ea5a4);color:#fff;
+    font-weight:800;font-size:15px;letter-spacing:.5px;box-shadow:0 4px 14px rgba(11,107,216,.3)
+  }
+  .logo-txt b{display:block;font-size:16px;letter-spacing:.2px}
+  .logo-txt span{display:block;font-size:11.5px;color:var(--ink-3);margin-top:1px}
+  .search{
+    flex:1 1 320px;min-width:220px;position:relative;
+  }
+  .search input{
+    width:100%;height:44px;border-radius:12px;border:1px solid var(--line);
+    background:#fff;padding:0 42px 0 42px;font-size:14.5px;color:var(--ink);
+    outline:none;transition:.18s;box-shadow:0 1px 2px rgba(16,32,56,.04)
+  }
+  .search input::placeholder{color:#a6b2c3}
+  .search input:focus{border-color:#bcd4f5;box-shadow:0 0 0 4px rgba(11,107,216,.10)}
+  .search .ico{position:absolute;left:14px;top:11px;width:20px;height:20px;opacity:.45}
+  .search kbd{
+    position:absolute;right:12px;top:12px;font:600 11px/1 ui-monospace,monospace;
+    color:#8fa0b5;background:#f1f4f9;border:1px solid #e2e8f1;border-radius:6px;padding:4px 6px
+  }
+  .head-actions{display:flex;gap:8px;flex:none}
+  .btn{
+    height:44px;padding:0 16px;border-radius:12px;border:1px solid var(--line);
+    background:#fff;color:var(--ink-2);font-size:13.5px;font-weight:600;cursor:pointer;
+    display:inline-flex;align-items:center;gap:7px;transition:.16s;white-space:nowrap
+  }
+  .btn:hover{border-color:#cfdcf0;color:var(--ink);box-shadow:var(--shadow)}
+  .btn-primary{background:linear-gradient(135deg,#0b6bd8,#0a86c9);color:#fff;border:0;box-shadow:0 6px 16px rgba(11,107,216,.28)}
+  .btn-primary:hover{color:#fff;transform:translateY(-1px);box-shadow:0 10px 24px rgba(11,107,216,.34)}
+  .btn.active{border-color:#bcd4f5;background:#eef5ff;color:#0b5cc0}
+
+  /* ---------- hero ---------- */
+  .hero{max-width:1280px;margin:0 auto;padding:30px 24px 8px}
+  .hero h1{
+    margin:0;font-size:30px;line-height:1.25;letter-spacing:-.4px;font-weight:800;
+  }
+  .hero h1 em{
+    font-style:normal;background:linear-gradient(100deg,#0b6bd8,#0ea5a4);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .hero p{margin:9px 0 0;color:var(--ink-2);font-size:14.5px;max-width:760px;line-height:1.7}
+  .stats{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}
+  .stat{
+    background:#fff;border:1px solid var(--line);border-radius:12px;padding:9px 14px;
+    display:flex;align-items:baseline;gap:7px;box-shadow:0 1px 2px rgba(16,32,56,.04)
+  }
+  .stat b{font-size:19px;font-weight:800;letter-spacing:-.3px}
+  .stat span{font-size:12px;color:var(--ink-3)}
+
+  /* ---------- filters ---------- */
+  .filters{max-width:1280px;margin:16px auto 0;padding:0 24px}
+  .filter-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+  .filter-label{font-size:12.5px;color:var(--ink-3);font-weight:600;width:52px;flex:none}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);
+    border-radius:999px;padding:7px 13px;font-size:13px;font-weight:600;cursor:pointer;
+    transition:.15s;display:inline-flex;align-items:center;gap:6px;line-height:1
+  }
+  .chip:hover{border-color:#cfdcf0;color:var(--ink)}
+  .chip .n{font-size:11px;font-weight:600;color:#9aa9bd}
+  .chip.on{background:#12233b;border-color:#12233b;color:#fff}
+  .chip.on .n{color:rgba(255,255,255,.66)}
+  .chip .dot{width:7px;height:7px;border-radius:50%}
+
+  .toolbar{
+    display:flex;align-items:center;justify-content:space-between;gap:12px;
+    margin:18px 0 12px;flex-wrap:wrap
+  }
+  .result-txt{font-size:13.5px;color:var(--ink-2)}
+  .result-txt b{font-size:18px;font-weight:800;color:var(--ink);margin:0 3px}
+  .sortbox{display:flex;align-items:center;gap:8px}
+  select{
+    height:36px;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--ink-2);
+    font-size:13px;padding:0 10px;outline:none;cursor:pointer
+  }
+
+  /* ---------- grid ---------- */
+  .grid{
+    max-width:1280px;margin:0 auto;padding:0 24px 40px;
+    display:grid;grid-template-columns:repeat(auto-fill,minmax(248px,1fr));gap:18px
+  }
+  .card{
+    position:relative;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;box-shadow:var(--shadow);transition:transform .18s,box-shadow .18s,border-color .18s;
+    display:flex;flex-direction:column
+  }
+  .card:hover{transform:translateY(-3px);box-shadow:var(--shadow-h);border-color:#d5e2f5}
+  .thumb{position:relative;aspect-ratio:600/394;background:#eef2f8;overflow:hidden}
+  .thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s}
+  .card:hover .thumb img{transform:scale(1.03)}
+  .subj{
+    position:absolute;left:10px;top:10px;font-size:11.5px;font-weight:700;color:#fff;
+    padding:4px 9px;border-radius:999px;backdrop-filter:blur(6px);letter-spacing:.2px
+  }
+  .fav{
+    position:absolute;right:9px;top:9px;width:30px;height:30px;border-radius:9px;border:0;
+    background:rgba(255,255,255,.88);display:grid;place-items:center;cursor:pointer;color:#8595ab;
+    transition:.16s;opacity:0
+  }
+  .fav svg{width:16px;height:16px}
+  .card:hover .fav,.fav.on{opacity:1}
+  .fav.on{color:#e8a33d;background:#fff}
+  .body{padding:12px 13px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
+  .title{font-size:14.5px;font-weight:700;line-height:1.4;letter-spacing:-.1px}
+  .title-en{font-size:11.5px;color:var(--ink-3);line-height:1.3}
+  .desc{
+    font-size:12px;color:var(--ink-2);line-height:1.6;margin-top:2px;
+    display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden
+  }
+  .meta{margin-top:auto;padding-top:8px;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+  .tag{
+    font-size:11px;font-weight:600;color:#65798f;background:#f2f5fa;border:1px solid #e8eef7;
+    border-radius:6px;padding:3px 7px;line-height:1
+  }
+  .tag.en{color:#9a6a1d;background:#fdf5e6;border-color:#f6e6c8}
+
+  .empty{
+    grid-column:1/-1;text-align:center;padding:70px 20px;color:var(--ink-3);
+  }
+  .empty b{display:block;font-size:15px;color:var(--ink-2);margin-bottom:6px}
+
+  footer{
+    border-top:1px solid var(--line);background:#fff;margin-top:20px;
+  }
+  .foot{max-width:1280px;margin:0 auto;padding:22px 24px 34px;color:var(--ink-3);font-size:12.5px;line-height:1.8}
+  .foot a{color:#0b6bd8}
+  .foot .sep{margin:0 6px;opacity:.4}
+
+  @media(max-width:720px){
+    .topbar-in{padding:12px 16px}
+    .head-actions{display:none}
+    .hero{padding:20px 16px 4px}
+    .hero h1{font-size:23px}
+    .filters,.grid{padding-left:16px;padding-right:16px}
+    .filter-label{width:100%}
+    .grid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+    .desc{-webkit-line-clamp:1}
+    .title{font-size:13px}
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <div class="logo">
+      <div class="logo-mark">PhET</div>
+      <div class="logo-txt">
+        <b>离线模拟库</b>
+        <span>__COUNT__ 个 HTML5 互动动画 · 本机运行</span>
+      </div>
+    </div>
+    <div class="search">
+      <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="搜索：力学、分子、分数、wave、gravity…" autocomplete="off" spellcheck="false">
+      <kbd>/</kbd>
+    </div>
+    <div class="head-actions">
+      <button class="btn" id="favToggle">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M12 3l2.6 5.4 5.9.8-4.3 4.2 1 5.9-5.2-2.8-5.2 2.8 1-5.9L3.5 9.2l5.9-.8z"/></svg>
+        收藏夹
+      </button>
+      <button class="btn btn-primary" id="randomBtn">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M3 6h4l11 12h3M3 18h4l3-3.3M17 6h4M18 3l3 3-3 3M18 15l3 3-3 3"/></svg>
+        随机打开
+      </button>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <h1>把整个 <em>PhET 实验室</em> 搬回本地</h1>
+  <p>物理、化学、生物、地球科学、数学与统计的官方 HTML5 互动模拟，已全部下载为单文件网页。点击卡片即可在浏览器中打开，断网也能正常演示。所有实验均可交互操作、可拖拽、可调参。</p>
+  <div class="stats">
+    <div class="stat"><b id="s1">__COUNT__</b><span>个模拟</span></div>
+    <div class="stat"><b id="s2">__SUBJ_N__</b><span>个学科</span></div>
+    <div class="stat"><b id="s3">__SIZE_MB__</b><span>MB 本地体积</span></div>
+    <div class="stat"><b>0</b><span>联网依赖</span></div>
+  </div>
+</section>
+
+<section class="filters">
+  <div class="filter-row" id="subjectRow">
+    <span class="filter-label">学科</span>
+  </div>
+  <div class="filter-row" id="gradeRow">
+    <span class="filter-label">学段</span>
+  </div>
+</section>
+
+<section class="filters" style="padding:0">
+  <div class="toolbar" style="max-width:1280px;margin:16px auto 12px;padding:0 24px">
+    <div class="result-txt">共 <b id="cnt">128</b> 个模拟 <span id="filterNote"></span></div>
+    <div class="sortbox">
+      <label for="sort" style="font-size:12.5px;color:var(--ink-3)">排序</label>
+      <select id="sort">
+        <option value="default">按学科推荐</option>
+        <option value="zh">中文名 A→Z</option>
+        <option value="en">英文名 A→Z</option>
+        <option value="grade">学段由低到高</option>
+      </select>
+    </div>
+  </div>
+</section>
+
+<main class="grid" id="grid"></main>
+
+<footer>
+  <div class="foot">
+    <div>模拟内容来自 <a href="https://phet.colorado.edu" target="_blank" rel="noopener">PhET Interactive Simulations</a>，University of Colorado Boulder 开发，依据 CC BY 4.0 / CC BY-NC 4.0 许可免费用于教学，请勿用于商业用途。</div>
+    <div>本页仅收录官方 HTML5 版本共 __COUNT__ 个；旧版 Java 模拟（需 CheerpJ 运行环境）不在离线包内。<span class="sep"></span>生成于 2026-12-05</div>
+    <div style="margin-top:6px">启动方式：在 phet-offline 目录执行 <code style="background:#f2f5fa;border:1px solid #e5ebf4;border-radius:6px;padding:2px 7px;font:600 12px/1.6 ui-monospace,monospace;color:#33465e">python start.py</code>，Windows 可直接双击「启动.bat」。</div>
+  </div>
+</footer>
+
+<script>
+const SIMS = __SIM_DATA__;
+
+const SUBJ_COLOR = {
+  '物理':'#2563eb','化学':'#7c3aed','生物':'#059669','地球与空间':'#0891b2','数学与统计':'#ea580c'
+};
+const GRADES = ['小学','初中','高中','大学'];
+const GRADE_ORDER = {'物理':0,'化学':1,'生物':2,'地球与空间':3,'数学与统计':4};
+
+const state = { q:'', subject:'全部', grade:'', favOnly:false, sort:'default' };
+const favs = new Set(JSON.parse(localStorage.getItem('phet-favs')||'[]'));
+const $ = s => document.querySelector(s);
+
+/* ---- 学科 chips ---- */
+const subjCounts = {};
+SIMS.forEach(s => s.subjects.forEach(x => subjCounts[x]=(subjCounts[x]||0)+1));
+const subjRow = $('#subjectRow');
+[['全部', SIMS.length], ...Object.entries(subjCounts).sort((a,b)=>b[1]-a[1])].forEach(([name,n])=>{
+  const b = document.createElement('button');
+  b.className = 'chip' + (name==='全部' ? ' on' : '');
+  b.dataset.subject = name;
+  b.innerHTML = (name==='全部' ? '' : `<span class="dot" style="background:${SUBJ_COLOR[name]}"></span>`) +
+                `${name}<span class="n">${n}</span>`;
+  b.onclick = () => {
+    state.subject = name;
+    subjRow.querySelectorAll('.chip').forEach(c=>c.classList.toggle('on', c.dataset.subject===name));
+    render();
+  };
+  subjRow.appendChild(b);
+});
+
+/* ---- 学段 chips ---- */
+const gradeRow = $('#gradeRow');
+[['','全部学段'],['0','小学'],['1','初中'],['2','高中'],['3','大学']].forEach(([v,label])=>{
+  const b = document.createElement('button');
+  b.className='chip'+(v===''?' on':'');
+  b.dataset.grade=v; b.textContent=label;
+  b.onclick=()=>{
+    state.grade=v;
+    gradeRow.querySelectorAll('.chip').forEach(c=>c.classList.toggle('on', c.dataset.grade===v));
+    render();
+  };
+  gradeRow.appendChild(b);
+});
+
+/* ---- 搜索 ---- */
+$('#q').addEventListener('input', e=>{ state.q = e.target.value.trim().toLowerCase(); render(); });
+document.addEventListener('keydown', e=>{
+  if(e.key==='/' && document.activeElement.tagName!=='INPUT'){ e.preventDefault(); $('#q').focus(); }
+  if(e.key==='Escape' && document.activeElement===$('#q')){ $('#q').value=''; state.q=''; render(); }
+});
+$('#sort').onchange = e => { state.sort = e.target.value; render(); };
+$('#favToggle').onclick = e => {
+  state.favOnly = !state.favOnly;
+  e.currentTarget.classList.toggle('active', state.favOnly);
+  render();
+};
+$('#randomBtn').onclick = () => {
+  const pool = currentList();
+  if(!pool.length) return;
+  const s = pool[Math.floor(Math.random()*pool.length)];
+  window.open(s.file, '_blank');
+};
+
+function gradeLabel(s){
+  const lo = s.grade_low ?? 0, hi = s.grade_high ?? 0;
+  return lo===hi ? GRADES[lo] : GRADES[lo]+'–'+GRADES[hi];
+}
+function matches(s){
+  if(state.subject!=='全部' && !s.subjects.includes(state.subject)) return false;
+  if(state.grade!==''){
+    const g = +state.grade, lo = s.grade_low ?? 0, hi = s.grade_high ?? 0;
+    if(!(g>=lo && g<=hi)) return false;
+  }
+  if(state.favOnly && !favs.has(s.slug)) return false;
+  if(state.q){
+    const hay = (s.title+' '+s.title_en+' '+s.slug+' '+s.subjects.join(' ')+' '+s.desc).toLowerCase();
+    if(!state.q.split(/\s+/).every(w=>hay.includes(w))) return false;
+  }
+  return true;
+}
+function currentList(){
+  let list = SIMS.filter(matches);
+  if(state.sort==='zh') list.sort((a,b)=>a.title.localeCompare(b.title,'zh-Hans-CN'));
+  else if(state.sort==='en') list.sort((a,b)=>a.title_en.localeCompare(b.title_en));
+  else if(state.sort==='grade') list.sort((a,b)=>(a.grade_low??0)-(b.grade_low??0) || a.title.localeCompare(b.title,'zh-Hans-CN'));
+  else list.sort((a,b)=>GRADE_ORDER[a.subjects[0]]-GRADE_ORDER[b.subjects[0]] || a.title.localeCompare(b.title,'zh-Hans-CN'));
+  return list;
+}
+
+const frag = document.createDocumentFragment();
+function render(){
+  const list = currentList();
+  const grid = $('#grid');
+  grid.innerHTML = '';
+  $('#cnt').textContent = list.length;
+  $('#filterNote').textContent = list.length===SIMS.length ? '' : `（已筛选，全部 ${SIMS.length} 个）`;
+
+  if(!list.length){
+    grid.innerHTML = `<div class="empty"><b>没有匹配的模拟</b>换个关键词，或点上方「全部」重置筛选</div>`;
+    return;
+  }
+  const f = document.createDocumentFragment();
+  list.forEach(s=>{
+    const a = document.createElement('a');
+    a.className='card'; a.href=s.file; a.target='_blank'; a.rel='noopener';
+    const isFav = favs.has(s.slug);
+    a.innerHTML = `
+      <div class="thumb">
+        <img src="${s.thumb}" alt="${s.title}" loading="lazy" decoding="async">
+        <span class="subj" style="background:${SUBJ_COLOR[s.subjects[0]]||'#64748b'}">${s.subjects[0]}</span>
+        <button class="fav ${isFav?'on':''}" title="收藏" aria-label="收藏">
+          <svg viewBox="0 0 24 24" fill="${isFav?'currentColor':'none'}" stroke="currentColor" stroke-width="2">
+            <path d="M12 3l2.6 5.4 5.9.8-4.3 4.2 1 5.9-5.2-2.8-5.2 2.8 1-5.9L3.5 9.2l5.9-.8z"/></svg>
+        </button>
+      </div>
+      <div class="body">
+        <div class="title">${s.title}</div>
+        ${s.title!==s.title_en ? `<div class="title-en">${s.title_en}</div>`:''}
+        <div class="desc">${s.desc||''}</div>
+        <div class="meta">
+          <span class="tag">${gradeLabel(s)}</span>
+          ${/[\u4e00-\u9fff]/.test(s.title) ? '' : '<span class="tag en">英文界面</span>'}
+          <span class="tag" style="margin-left:auto">v${s.version}</span>
+        </div>
+      </div>`;
+    a.querySelector('.fav').addEventListener('click', ev=>{
+      ev.preventDefault(); ev.stopPropagation();
+      if(favs.has(s.slug)) favs.delete(s.slug); else favs.add(s.slug);
+      localStorage.setItem('phet-favs', JSON.stringify([...favs]));
+      if(state.favOnly) render();
+      else {
+        const btn = ev.currentTarget;
+        const on = favs.has(s.slug);
+        btn.classList.toggle('on', on);
+        btn.querySelector('svg').setAttribute('fill', on?'currentColor':'none');
+      }
+    });
+    f.appendChild(a);
+  });
+  grid.appendChild(f);
+}
+render();
+</script>
+</body>
+</html>
